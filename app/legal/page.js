@@ -87,6 +87,8 @@ const LegalPage = () => {
               <p>
                 The Service works with licensed financial partners to process global payments. CrossborderPe does not
                 directly handle settlement or clearing unless stated otherwise and may restrict access by region.
+                All accounts and collections facilitated are strictly non-interest bearing; CrossborderPe does not offer,
+                provide, or promote interest, yields, or returns on account balances.
               </p>
             </div>
 

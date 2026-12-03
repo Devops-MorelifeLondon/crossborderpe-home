@@ -83,13 +83,6 @@ const Footer = () => {
           ))}
         </div>
 
-        {/* Compliance Disclaimer */}
-        <div className="pt-6 pb-6 border-t border-gray-100 text-xs text-gray-500 leading-relaxed">
-          <p>
-            <strong className="text-gray-700 font-semibold">Regulatory Disclaimer:</strong> CrossborderPe is a financial technology platform, not a bank. Cross-border payment infrastructure, virtual collection accounts, and foreign currency conversion are facilitated in partnership with tier-1 regulated banking partners and authorized financial institutions. All transactions are executed in strict compliance with applicable foreign exchange regulations and local statutory standards.
-          </p>
-        </div>
-
         {/* Bottom Bar */}
         <div className="pt-6 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
           <div className="text-gray-700 text-sm">
